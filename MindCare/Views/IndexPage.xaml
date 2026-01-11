@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MindCare.Views.IndexPage"
+             Shell.NavBarIsVisible="False"
+             Title="MindCare"
+             BackgroundColor="#F7FAF9"
+             NavigationPage.HasNavigationBar="False">
+
+    <Grid>
+        <Image Source="fondo.png"
+               Aspect="AspectFill"
+               Opacity="0.15"
+               VerticalOptions="FillAndExpand"
+               HorizontalOptions="FillAndExpand" />
+
+        <ScrollView>
+            <StackLayout Padding="20" Spacing="20">
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <Label Text="MindCare"
+                           FontSize="30"
+                           FontAttributes="Bold"
+                           TextColor="#2B4C3F"
+                           VerticalOptions="Center"
+                           HorizontalOptions="Start"
+                           Grid.Column="0" />
+
+                    <Frame Grid.Column="1"
+                           Padding="5"
+                           CornerRadius="30"
+                           HeightRequest="50"
+                           WidthRequest="50"
+                           BackgroundColor="White"
+                           HasShadow="True"
+                           VerticalOptions="Center"
+                           HorizontalOptions="End">
+                        <ImageButton Source="usuario.png"
+                                     BackgroundColor="Transparent"
+                                     Aspect="AspectFit"
+                                     Clicked="OnProfileClicked" />
+                    </Frame>
+                </Grid>
+
+                <Label x:Name="WelcomeLabel"
+                       Text="Bienvenido"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       TextColor="#4E5D52"
+                       HorizontalOptions="Center"
+                       Margin="0,10,0,10" />
+
+                <Grid ColumnSpacing="15" RowSpacing="15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <Frame Grid.Row="0" Grid.Column="0"
+                           CornerRadius="20"
+                           Padding="20"
+                           BackgroundColor="#D6F5EC"
+                           HasShadow="True">
+                        <StackLayout Spacing="8">
+                            <Label Text="🧠 Asistente de IA" FontAttributes="Bold" FontSize="20" TextColor="#196C60" />
+                            <Label Text="Habla con un asistente emocional disponible 24/7." FontSize="14" TextColor="#14574C" />
+                            <Button Text="Ir al Asistente" Clicked="OnIAButtonClicked"
+                                    BackgroundColor="#49A89D" TextColor="White"
+                                    CornerRadius="12" />
+                        </StackLayout>
+                    </Frame>
+
+                    <Frame Grid.Row="0" Grid.Column="1"
+                           CornerRadius="20"
+                           Padding="20"
+                           BackgroundColor="#FFF3D6"
+                           HasShadow="True">
+                        <StackLayout Spacing="8">
+                            <Label Text="🩺 Test de Salud Mental" FontAttributes="Bold" FontSize="20" TextColor="#8A6C32" />
+                            <Label Text="Evalúa tu bienestar emocional con tests interactivos." FontSize="14" TextColor="#705624" />
+                            <Button x:Name="btnIniciar" Text="Iniciar Test" Clicked="BtnIniciar_Clicked"
+                                    BackgroundColor="#E6B84F" TextColor="White"
+                                    CornerRadius="12" HeightRequest="50" />
+                        </StackLayout>
+                    </Frame>
+
+                    <Frame Grid.Row="1" Grid.Column="0"
+                           CornerRadius="20"
+                           Padding="20"
+                           BackgroundColor="#E8DAF6"
+                           HasShadow="True">
+                        <StackLayout Spacing="8">
+                            <Label Text="🧩 Juego de Memoria" FontAttributes="Bold" FontSize="20" TextColor="#5F3D85" />
+                            <Label Text="Entrena tu concentración y memoria jugando." FontSize="14" TextColor="#4A2D68" />
+                            <Button Text="Jugar Ahora" Clicked="OnGameButtonClicked"
+                                    BackgroundColor="#8A5ABF" TextColor="White"
+                                    CornerRadius="12" />
+                        </StackLayout>
+                    </Frame>
+
+                    <Frame Grid.Row="1" Grid.Column="1"
+                           CornerRadius="20"
+                           Padding="20"
+                           BackgroundColor="#FBD9E2"
+                           HasShadow="True">
+                        <StackLayout Spacing="8">
+                            <Label Text="📊 Gráfico Semanal" FontAttributes="Bold" FontSize="20" TextColor="#B23757" />
+                            <Label Text="Visualiza tus resultados semanales y genera un informe." FontSize="14" TextColor="#8E2945" />
+                            <Button Text="Ver Progreso" Clicked="BtnVerProgreso_Clicked"
+                                    BackgroundColor="#D65A7A" TextColor="White"
+                                    CornerRadius="12" />
+                        </StackLayout>
+                    </Frame>
+
+                    <Frame Grid.Row="2" Grid.ColumnSpan="2"
+                           CornerRadius="20"
+                           Padding="20"
+                           BackgroundColor="#E3DBF9"
+                           HasShadow="True">
+                        <StackLayout Spacing="8">
+                            <Label Text="📷 Detección de Emociones" FontAttributes="Bold" FontSize="20" TextColor="#4B3A91" />
+                            <Label Text="Analiza tu rostro para detectar emociones, edad y género." FontSize="14" TextColor="#392C6D" />
+                            <Button Text="Abrir Detección" Clicked="OnEmocionDetector_Clicked"
+                                    BackgroundColor="#6B5EB3" TextColor="White"
+                                    CornerRadius="12" />
+                        </StackLayout>
+                    </Frame>
+
+                    <Frame Grid.Row="3" Grid.ColumnSpan="2"
+                           CornerRadius="20"
+                           Padding="20"
+                           BackgroundColor="#D6E7F9"
+                           HasShadow="True"
+                           Margin="0,10">
+                        <StackLayout Spacing="8">
+                            <Label Text="📖 Historial de Historias" FontAttributes="Bold" FontSize="20" TextColor="#285E9F" />
+                            <Label Text="Revisa las historias generadas a partir de tus emociones." FontSize="14" TextColor="#1F497A" />
+                            <Button Text="Ver Historial"
+                                Clicked="BtnHistorial_Clicked"
+                                BackgroundColor="#4E94D9"
+                                TextColor="White"
+                                CornerRadius="12" />
+                        </StackLayout>
+                    </Frame>
+
+                </Grid>
+            </StackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

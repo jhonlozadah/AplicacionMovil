@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MindCare.Views.StoryPage"
+             BackgroundColor="#FFF8E1"
+             Title="Tu Historia">
+
+    <ScrollView>
+        <StackLayout Padding="25" Spacing="20">
+
+            <Label Text="🌟 Tu Historia Emocional"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#6D4C41" />
+
+            <Frame HasShadow="True"
+                   CornerRadius="20"
+                   Padding="0"
+                   HeightRequest="250">
+                <Image Source="{Binding Imagen}"/>
+            </Frame>
+
+            <Label Text="{Binding Historia}"
+                   FontSize="18"
+                   TextColor="#4E342E"
+                   LineBreakMode="WordWrap"
+                   HorizontalTextAlignment="Center" />
+            
+            <Button Text="Guardar Historia"
+                BackgroundColor="#81C784"
+                TextColor="White"
+                FontAttributes="Bold"
+                CornerRadius="10"
+                HeightRequest="50"
+                Clicked="OnGuardarClicked"/>
+
+            <Button Text="Volver al Inicio"
+                    BackgroundColor="#FFAB91"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="10"
+                    HeightRequest="50"
+                    Clicked="OnBackClicked" />
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

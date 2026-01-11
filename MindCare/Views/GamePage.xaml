@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:MindCare.Views"
+             x:Class="MindCare.Views.GamePage"
+             x:Name="Page"
+             Title="Juego de Memoria">
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <local:InverseBoolConverter x:Key="InverseBoolConverter"/>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <Grid>
+
+        <Image Source="fondo_dificultad.png"
+               Aspect="AspectFill"
+               HorizontalOptions="FillAndExpand"
+               VerticalOptions="FillAndExpand" />
+
+        <Grid Padding="10"
+              RowSpacing="10"
+              ColumnSpacing="10">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <StackLayout Orientation="Horizontal"
+                         HorizontalOptions="Center"
+                         Grid.Row="0"
+                         Spacing="5"
+                         Padding="10">
+                <Label Text="Puntos:"
+                       FontSize="Medium"
+                       FontAttributes="Bold"
+                       TextColor="#000000" />
+                <Label Text="{Binding Score}"
+                       FontSize="Medium"
+                       TextColor="#000000" />
+
+                <Label Text="   |   Tiempo:"
+                       FontSize="Medium"
+                       FontAttributes="Bold"
+                       TextColor="#000000" />
+                <Label Text="{Binding TimeElapsed, StringFormat='{0:mm\\:ss}'}"
+                       FontSize="Medium"
+                       TextColor="#000000" />
+            </StackLayout>
+
+            <ScrollView Grid.Row="1">
+                <Grid x:Name="CardsGrid"
+                      Padding="10"
+                      HorizontalOptions="Center"
+                      VerticalOptions="Center"
+                      RowSpacing="15"
+                      ColumnSpacing="15" />
+            </ScrollView>
+        </Grid>
+    </Grid>
+</ContentPage>

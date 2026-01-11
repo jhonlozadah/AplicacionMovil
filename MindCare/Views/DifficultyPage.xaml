@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MindCare.Views.DifficultyPage"
+             Title="Selecciona Dificultad">
+
+    <Grid>
+
+        <Image Source="fondo_dificultad.png"
+               Aspect="AspectFill"
+               HorizontalOptions="FillAndExpand"
+               VerticalOptions="FillAndExpand" />
+
+        <ScrollView>
+            <StackLayout Padding="30"
+                         Spacing="25"
+                         VerticalOptions="CenterAndExpand"
+                         HorizontalOptions="CenterAndExpand"
+                         WidthRequest="350"
+                         BackgroundColor="#FFFFFFCC">
+
+                <Label Text="Selecciona la Dificultad"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       TextColor="#000000"
+                       HorizontalTextAlignment="Center"
+                       Margin="0,0,0,10" />
+
+                <Frame BackgroundColor="#E8F5E9"
+                       BorderColor="#A5D6A7"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True">
+                    <StackLayout Orientation="Horizontal" Spacing="15">
+                        <Label Text="🌱"
+                               FontSize="28"
+                               VerticalOptions="Center" />
+                        <Label Text="Fácil"
+                               FontSize="20"
+                               TextColor="Black"
+                               VerticalOptions="Center"
+                               FontAttributes="Bold" />
+                        <Button Text="Seleccionar"
+                                Clicked="OnDifficultySelected"
+                                CommandParameter="Fácil"
+                                BackgroundColor="#A5D6A7"
+                                TextColor="Black"
+                                CornerRadius="20"
+                                HeightRequest="40"
+                                HorizontalOptions="EndAndExpand" />
+                    </StackLayout>
+                </Frame>
+
+                <Frame BackgroundColor="#FFFDE7"
+                       BorderColor="#FFF59D"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True">
+                    <StackLayout Orientation="Horizontal" Spacing="15">
+                        <Label Text="⚖️"
+                               FontSize="28"
+                               VerticalOptions="Center" />
+                        <Label Text="Normal"
+                               FontSize="20"
+                               TextColor="Black"
+                               VerticalOptions="Center"
+                               FontAttributes="Bold" />
+                        <Button Text="Seleccionar"
+                                Clicked="OnDifficultySelected"
+                                CommandParameter="Normal"
+                                BackgroundColor="#FFF59D"
+                                TextColor="Black"
+                                CornerRadius="20"
+                                HeightRequest="40"
+                                HorizontalOptions="EndAndExpand" />
+                    </StackLayout>
+                </Frame>
+
+                <Frame BackgroundColor="#FFEBEE"
+                       BorderColor="#EF9A9A"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True">
+                    <StackLayout Orientation="Horizontal" Spacing="15">
+                        <Label Text="🔥"
+                               FontSize="28"
+                               VerticalOptions="Center" />
+                        <Label Text="Difícil"
+                               FontSize="20"
+                               TextColor="Black"
+                               VerticalOptions="Center"
+                               FontAttributes="Bold" />
+                        <Button Text="Seleccionar"
+                                Clicked="OnDifficultySelected"
+                                CommandParameter="Difícil"
+                                BackgroundColor="#EF9A9A"
+                                TextColor="Black"
+                                CornerRadius="20"
+                                HeightRequest="40"
+                                HorizontalOptions="EndAndExpand" />
+                    </StackLayout>
+                </Frame>
+
+                <Button Text="Volver al Inicio"
+                        Clicked="OnVolverInicioClicked"
+                        BackgroundColor="#2196F3"
+                        TextColor="White"
+                        CornerRadius="20"
+                        HeightRequest="50"
+                        FontAttributes="Bold"
+                        FontSize="17"
+                        Margin="0,20,0,0" />
+            </StackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

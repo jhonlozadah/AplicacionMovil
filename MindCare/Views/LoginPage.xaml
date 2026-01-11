@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MindCare.Views.LoginPage"
+             Shell.NavBarIsVisible="False"
+             Title="MindCare - Login"
+             NavigationPage.HasNavigationBar="False">
+
+    <Grid>
+        <Image Source="fondo_login.png"
+               Aspect="AspectFill"
+               HorizontalOptions="FillAndExpand"
+               VerticalOptions="FillAndExpand" />
+
+        <ScrollView>
+            <StackLayout Padding="30" Spacing="25" VerticalOptions="CenterAndExpand" HorizontalOptions="CenterAndExpand">
+
+                <StackLayout Spacing="8" HorizontalOptions="Center">
+                    <Label Text="MindCare"
+                           FontSize="36"
+                           FontAttributes="Bold"
+                           TextColor="#333333"
+                           HorizontalTextAlignment="Center"
+                           Margin="0,-10,0,0" />
+                    <Frame BackgroundColor="#FFFFFF88"
+                           Padding="10"
+                           CornerRadius="60"
+                           HasShadow="True"
+                           HeightRequest="120"
+                           WidthRequest="120"
+                           HorizontalOptions="Center">
+                        <Image Source="logologin.png"
+                               WidthRequest="100"
+                               HeightRequest="100"
+                               HorizontalOptions="Center" />
+                    </Frame>
+                </StackLayout>
+
+                <Frame BackgroundColor="#FFFFFFCC"
+                       CornerRadius="25"
+                       Padding="5"
+                       HasShadow="True"
+                       BorderColor="#94D2BD"
+                       Margin="0,10,0,0">
+                    <Grid ColumnDefinitions="Auto,*,Auto" VerticalOptions="Center">
+                        <Image Source="usuario.png"
+                               WidthRequest="30"
+                               HeightRequest="30"
+                               Margin="15,0"
+                               VerticalOptions="Center" />
+                        <Entry x:Name="usernameEntry"
+                               Grid.Column="1"
+                               Placeholder="Usuario"
+                               TextColor="#333333"
+                               PlaceholderColor="#888888"
+                               BackgroundColor="Transparent"
+                               HeightRequest="50"
+                               FontSize="16"
+                               Margin="10,0" />
+                    </Grid>
+                </Frame>
+
+                <Frame BackgroundColor="#FFFFFFCC"
+                       CornerRadius="25"
+                       Padding="5"
+                       HasShadow="True"
+                       BorderColor="#94D2BD">
+                    <Grid ColumnDefinitions="Auto,*,Auto" VerticalOptions="Center">
+                        <Image Source="candado.png"
+                               WidthRequest="30"
+                               HeightRequest="30"
+                               Margin="15,0"
+                               VerticalOptions="Center" />
+                        <Entry x:Name="passwordEntry"
+                               Grid.Column="1"
+                               Placeholder="Contraseña"
+                               IsPassword="True"
+                               TextColor="#333333"
+                               PlaceholderColor="#888888"
+                               BackgroundColor="Transparent"
+                               HeightRequest="50"
+                               FontSize="16"
+                               Margin="10,0" />
+                        <ImageButton x:Name="togglePasswordButton"
+                                     Grid.Column="2"
+                                     Source="ojo_tachado.png"
+                                     BackgroundColor="Transparent"
+                                     WidthRequest="35"
+                                     HeightRequest="35"
+                                     Margin="5,0"
+                                     Clicked="OnTogglePasswordVisibilityClicked" />
+                    </Grid>
+                </Frame>
+
+                <Button Text="Iniciar"
+                        Clicked="OnLoginClicked"
+                        BackgroundColor="#94D2BD"
+                        TextColor="#000000"
+                        CornerRadius="25"
+                        HeightRequest="50"
+                        FontAttributes="Bold"
+                        FontSize="17"
+                        Margin="0,5" />
+
+                <StackLayout Orientation="Horizontal"
+                             HorizontalOptions="Center"
+                             Spacing="12"
+                             Margin="0,10">
+                    <Label Text="¿Olvidaste tu contraseña?"
+                           FontSize="13"
+                           TextColor="#555555">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnForgotPasswordTapped"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+                    <Label Text="Regístrate"
+                           FontSize="13"
+                           FontAttributes="Bold"
+                           TextColor="#457B9D">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnRegisterTapped"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+                </StackLayout>
+
+                <Button Text="🔍 Iniciar con Reconocimiento Facial"
+                        BackgroundColor="#006DA4"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="25"
+                        FontSize="16"
+                        HeightRequest="50"
+                        Clicked="OnVerificarRostroClicked"
+                        Margin="0,10,0,0" />
+
+            </StackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

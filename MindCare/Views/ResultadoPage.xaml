@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MindCare.Views.ResultadoPage"
+             Title="Resultado"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <StackLayout Padding="30"
+                     Spacing="25"
+                     VerticalOptions="CenterAndExpand"
+                     HorizontalOptions="CenterAndExpand"
+                     WidthRequest="400">
+
+            <Label x:Name="lblPuntuacion"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="#000000"
+                   HorizontalTextAlignment="Center"
+                   LineHeight="1.3" />
+
+            <Label x:Name="lblEstado"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="#1E88E5"
+                   HorizontalTextAlignment="Center"
+                   LineHeight="1.3" />
+
+            <Label x:Name="lblDescripcion"
+                   FontSize="17"
+                   TextColor="#555555"
+                   HorizontalTextAlignment="Center"
+                   LineHeight="1.5" />
+
+            <Label x:Name="lblRecomendaciones"
+                   FontSize="17"
+                   TextColor="#000000"
+                   HorizontalTextAlignment="Start"
+                   LineHeight="1.5" />
+
+            <Button Text="Volver al Inicio"
+                    Clicked="VolverInicio_Clicked"
+                    BackgroundColor="#47E0C4"
+                    TextColor="#000000"
+                    CornerRadius="20"
+                    HeightRequest="50"
+                    FontAttributes="Bold"
+                    FontSize="16"
+                    Margin="0,20,0,0"/>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MindCare.Views.TestPage"
+             Title="Test de Salud Mental"
+             BackgroundColor="White">
+    <Grid>
+        <ScrollView>
+            <StackLayout Padding="30"
+                         Spacing="25"
+                         VerticalOptions="CenterAndExpand"
+                         HorizontalOptions="CenterAndExpand"
+                         WidthRequest="400">
+                <Label Text="Test de Salud Mental"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       TextColor="#000000"
+                       Margin="0,10,0,20" />
+
+                <StackLayout x:Name="preguntasStack"
+                             Spacing="18" />
+                <Frame BackgroundColor="Transparent"
+                       CornerRadius="20"
+                       HasShadow="True"
+                       Padding="0"
+                       Margin="0,15">
+                    <Button Text="Calcular Resultado"
+                            Clicked="CalcularResultado"
+                            BackgroundColor="#47E0C4"
+                            TextColor="#000000"
+                            CornerRadius="20"
+                            HeightRequest="50"
+                            FontAttributes="Bold"
+                            FontSize="17"/>
+                </Frame>
+                
+                <ActivityIndicator x:Name="loader"
+                   IsRunning="False"
+                   IsVisible="False"
+                   Color="#47E0C4"
+                   HeightRequest="50"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"/>
+            </StackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

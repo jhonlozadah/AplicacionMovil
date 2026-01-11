@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:converters="clr-namespace:MindCare.Views"
+             x:Class="MindCare.Views.ChatPage"
+             Title="Asistente de IA">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Opciones"
+                 Clicked="OnOpcionesClicked"
+                 Order="Primary"
+                 Priority="0" />
+    </ContentPage.ToolbarItems>
+
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <converters:MessageBackgroundConverter x:Key="MessageBackgroundConverter" />
+            <converters:MessageAlignmentConverter x:Key="MessageAlignmentConverter" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <Grid RowSpacing="0"
+          RowDefinitions="*,Auto">
+
+        <Image Source="chat.png"
+               Aspect="AspectFill"
+               VerticalOptions="FillAndExpand"
+               HorizontalOptions="FillAndExpand"
+               Grid.RowSpan="2" />
+
+        <StackLayout Grid.Row="0" Padding="10,10,10,0">
+            <CollectionView ItemsSource="{Binding ChatMessages}" Margin="0,0,0,10">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Padding="10"
+                               Margin="5"
+                               BackgroundColor="{Binding IsUser, Converter={StaticResource MessageBackgroundConverter}}"
+                               HorizontalOptions="{Binding IsUser, Converter={StaticResource MessageAlignmentConverter}}"
+                               CornerRadius="15"
+                               HasShadow="True">
+                            <StackLayout>
+                                <Label Text="{Binding Message}"
+                                       TextColor="Black"
+                                       FontSize="16" />
+                                <Label Text="{Binding Timestamp, StringFormat='{0:HH:mm}'}"
+                                       FontSize="12"
+                                       TextColor="Gray"
+                                       HorizontalOptions="End" />
+                            </StackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <Label Text="{Binding IntentosRestantes, StringFormat='Intentos disponibles: {0}'}"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   Margin="0,5,0,10" />
+        </StackLayout>
+
+        <Grid Grid.Row="1"
+              Padding="10"
+              ColumnSpacing="10"
+              BackgroundColor="Transparent">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+
+            <Frame BackgroundColor="#ffffff"
+                   CornerRadius="25"
+                   Padding="10"
+                   HasShadow="True"
+                   VerticalOptions="Center"
+                   HeightRequest="35">
+                <Entry x:Name="UserInputEntry"
+                       Text="{Binding UserInput}"
+                       Placeholder="Escribe tu mensaje..."
+                       FontSize="15"
+                       BackgroundColor="Transparent"
+                       TextColor="Black"
+                       VerticalOptions="Center"
+                       HorizontalOptions="FillAndExpand" />
+            </Frame>
+
+            <Button Text="➤"
+                    FontSize="22"
+                    TextColor="White"
+                    BackgroundColor="#007AFF"
+                    CornerRadius="22"
+                    WidthRequest="45"
+                    HeightRequest="45"
+                    VerticalOptions="Center"
+                    Command="{Binding SendCommand}"
+                    Grid.Column="1" />
+        </Grid>
+
+        <ActivityIndicator IsRunning="{Binding IsBusy}"
+                           IsVisible="{Binding IsBusy}"
+                           Color="#007AFF"
+                           VerticalOptions="Center"
+                           HorizontalOptions="Center"
+                           HeightRequest="60"
+                           WidthRequest="60"
+                           Margin="0,-100,0,0"
+                           Grid.RowSpan="2" />
+    </Grid>
+</ContentPage>

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" xmlns:microcharts="clr-namespace:Microcharts.Forms;assembly=Microcharts.Forms"
+             x:Class="MindCare.Views.GraficoProgresoPage"
+             BackgroundColor="White"
+             Title="Progreso Emocional">
+    <StackLayout Padding="20" Spacing="20">
+        <Label Text="Progreso Semanal"
+           FontSize="Medium"
+           HorizontalOptions="Center"
+           TextColor="Black" />
+
+        <microcharts:ChartView x:Name="graficoView"
+                            HeightRequest="250"
+                            WidthRequest="350"
+                            VerticalOptions="CenterAndExpand" />
+
+        <Button x:Name="btnGenerarInforme"
+            Text="Generar Informe Semanal"
+            BackgroundColor="#2196F3"
+            TextColor="White"
+            CornerRadius="10"
+            HeightRequest="50"
+            IsVisible="False"
+            Clicked="BtnGenerarInforme_Clicked" />
+    </StackLayout>
+</ContentPage>

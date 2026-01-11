@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" 
+             xmlns:xct="http://xamarin.com/schemas/2020/toolkit"
+             x:Class="MindCare.Views.ChatAvatar"
+             Title="Chatear con Avatar"
+             BackgroundColor="White">
+    <Grid>
+        <Grid RowDefinitions="*,Auto">
+            <Frame Grid.Row="0"
+               CornerRadius="30"
+               HasShadow="True"
+               Padding="0"
+               BackgroundColor="White"
+               HeightRequest="400"
+               WidthRequest="500"
+               VerticalOptions="Center"
+               HorizontalOptions="Center">
+                <WebView VerticalOptions="FillAndExpand"
+             HorizontalOptions="FillAndExpand"
+             Source="file:///android_asset/avatar.gif"/>
+            </Frame>
+
+            <StackLayout Grid.Row="1"
+                         VerticalOptions="End"
+                         HorizontalOptions="Center"
+                         Padding="20"
+                         Spacing="15">
+
+                <Label x:Name="ListeningLabel"
+                       Text="🎙 Escuchando..."
+                       TextColor="#007AFF"
+                       FontAttributes="Bold"
+                       FontSize="18"
+                       HorizontalOptions="Center"
+                       IsVisible="False"/>
+
+                <Frame CornerRadius="40"
+                       HasShadow="True"
+                       BackgroundColor="#007AFF"
+                       Padding="0"
+                       HeightRequest="80"
+                       WidthRequest="80"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center">
+                    <Button x:Name="MicButton"
+                            Text="🎤"
+                            FontSize="36"
+                            TextColor="White"
+                            BackgroundColor="Transparent"
+                            WidthRequest="80"
+                            HeightRequest="80"
+                            CornerRadius="40">
+                        <Button.Effects>
+                            <xct:TouchEffect StatusChanged="OnMicStatusChanged"/>
+                        </Button.Effects>
+                    </Button>
+                </Frame>
+            </StackLayout>
+        </Grid>
+    </Grid>
+</ContentPage>

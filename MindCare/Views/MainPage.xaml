@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:MindCare.ViewModels"
+             x:Class="MindCare.Views.MainPage"
+             Title="Detección de Emoción"
+             BackgroundColor="#f5f6fa">
+
+    <ScrollView>
+        <StackLayout Padding="30" Spacing="25" VerticalOptions="Center" HorizontalOptions="Center">
+
+            <Label Text="Detección de Emociones"
+                   FontAttributes="Bold"
+                   FontSize="Large"
+                   HorizontalTextAlignment="Center"
+                   TextColor="#2f3640" />
+
+            <Frame Padding="10"
+                   HasShadow="True"
+                   BackgroundColor="White"
+                   CornerRadius="15"
+                   BorderColor="#dcdde1">
+                <Image Source="{Binding SelectedImage}" HeightRequest="250" Aspect="AspectFit" />
+            </Frame>
+
+            <StackLayout Orientation="Horizontal" Spacing="15" HorizontalOptions="Center">
+                <Button Text="📁 Imagen"
+                        Command="{Binding SelectImageCommand}"
+                        BackgroundColor="#40739e"
+                        TextColor="White"
+                        CornerRadius="10"
+                        WidthRequest="130" />
+                <Button Text="📸 Foto"
+                        Command="{Binding TakePhotoCommand}"
+                        BackgroundColor="#44bd32"
+                        TextColor="White"
+                        CornerRadius="10"
+                        WidthRequest="130" />
+            </StackLayout>
+
+            <Frame Padding="15"
+                   BackgroundColor="#ffffff"
+                   BorderColor="#dcdde1"
+                   CornerRadius="15"
+                   HasShadow="True">
+                <Label Text="{Binding EmotionResult}"
+                       FontSize="Medium"
+                       TextColor="#192a56"
+                       HorizontalTextAlignment="Center" />
+            </Frame>
+
+            <Label Text="⚠️ La edad es un aproximado y varía según la imagen."
+                   FontSize="Small"
+                   TextColor="#e84118"
+                   HorizontalTextAlignment="Center" />
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

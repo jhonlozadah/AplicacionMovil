@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "texto": "¿Con qué frecuencia sientes ansiedad sin razón aparente?",
+    "alternativas": [ "Nunca", "A veces", "Frecuentemente", "Siempre" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 2,
+    "texto": "¿Cómo describirías tu estado de ánimo general en la última semana?",
+    "alternativas": [ "Estable y positivo", "Levemente cambiante", "Inestable", "Muy bajo o deprimido" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 3,
+    "texto": "¿Te cuesta disfrutar las cosas que antes te gustaban?",
+    "alternativas": [ "Para nada", "Un poco", "Bastante", "Mucho" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 4,
+    "texto": "¿Duermes lo suficiente y te despiertas descansado?",
+    "alternativas": [ "Siempre", "Casi siempre", "Rara vez", "Nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 5,
+    "texto": "¿Sientes que puedes hablar con alguien sobre tus emociones?",
+    "alternativas": [ "Siempre", "A menudo", "Rara vez", "Nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 6,
+    "texto": "¿Con qué frecuencia te sientes solo o desconectado de los demás?",
+    "alternativas": [ "Nunca", "A veces", "Frecuentemente", "Siempre" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 7,
+    "texto": "¿Tienes dificultad para concentrarte en tus actividades?",
+    "alternativas": [ "Nunca", "Algunas veces", "Casi siempre", "Siempre" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 8,
+    "texto": "¿Cómo reaccionas ante situaciones estresantes?",
+    "alternativas": [ "Me mantengo calmado y pienso soluciones", "Me estreso pero logro controlarlo", "Me paralizo o me frustro", "Me derrumbo emocionalmente" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 9,
+    "texto": "¿Con qué frecuencia sientes que tu vida carece de propósito?",
+    "alternativas": [ "Nunca", "Rara vez", "A menudo", "Siempre" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 10,
+    "texto": "¿Qué tan satisfecho estás con tu vida actual?",
+    "alternativas": [ "Muy satisfecho", "Moderadamente satisfecho", "Poco satisfecho", "Nada satisfecho" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 11,
+    "texto": "¿Practicas algún tipo de autocuidado?",
+    "alternativas": [ "Regularmente", "A veces", "Rara vez", "Nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 12,
+    "texto": "¿Con qué frecuencia te sientes irritable o impaciente sin razón clara?",
+    "alternativas": [ "Nunca", "Ocasionalmente", "Frecuentemente", "Siempre" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 13,
+    "texto": "¿Sientes que estás creciendo personalmente?",
+    "alternativas": [ "Totalmente", "En parte", "Muy poco", "Nada" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 14,
+    "texto": "¿Te has sentido culpable o inútil sin motivo claro?",
+    "alternativas": [ "Nunca", "A veces", "Frecuentemente", "Siempre" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 15,
+    "texto": "¿Tienes pensamientos negativos constantes sobre ti mismo?",
+    "alternativas": [ "Nunca", "A veces", "A menudo", "Siempre" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 16,
+    "texto": "¿Te sientes valorado por las personas que te rodean?",
+    "alternativas": [ "Siempre", "Frecuentemente", "Rara vez", "Nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 17,
+    "texto": "¿Eres capaz de perdonarte por tus errores?",
+    "alternativas": [ "Sí, sin problema", "A veces me cuesta", "Me culpo constantemente", "No puedo perdonarme" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 18,
+    "texto": "¿Cómo es tu diálogo interno?",
+    "alternativas": [ "Positivo y motivador", "Neutral", "Crítico", "Autodestructivo" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 19,
+    "texto": "¿Tienes metas claras para tu futuro?",
+    "alternativas": [ "Muy claras y definidas", "Algunas metas", "Pocas metas", "Ninguna" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 20,
+    "texto": "¿Tienes energía para realizar tus actividades diarias?",
+    "alternativas": [ "Siempre", "La mayoría de días", "Rara vez", "Nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 21,
+    "texto": "¿Realizas actividad física regularmente?",
+    "alternativas": [ "4+ veces por semana", "2-3 veces por semana", "1 vez por semana", "Nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 22,
+    "texto": "¿Te sientes amado o apreciado en tus relaciones?",
+    "alternativas": [ "Siempre", "A menudo", "Rara vez", "Nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 23,
+    "texto": "¿Con qué frecuencia sientes que todo te sobrepasa?",
+    "alternativas": [ "Nunca", "A veces", "A menudo", "Siempre" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 24,
+    "texto": "¿Tienes alguna práctica espiritual o de conexión interior?",
+    "alternativas": [ "Sí, constante", "A veces", "Muy poco", "Nada" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 25,
+    "texto": "¿Cuándo te sientes triste, sabes cómo ayudarte?",
+    "alternativas": [ "Sí, tengo estrategias", "A veces", "Me cuesta", "No sé cómo hacerlo" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 26,
+    "texto": "¿Qué tan capaz te sientes para tomar decisiones importantes?",
+    "alternativas": [ "Muy capaz", "Capaz con dudas", "Inseguro", "Totalmente incapaz" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 27,
+    "texto": "¿Sientes que tienes control sobre tu vida?",
+    "alternativas": [ "Sí, completamente", "En su mayoría", "Raramente", "Nada en absoluto" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 28,
+    "texto": "¿Expresas tus emociones de forma saludable?",
+    "alternativas": [ "Sí, abiertamente", "A veces me cuesta", "Rara vez lo hago", "Las reprimo completamente" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 29,
+    "texto": "¿Tienes relaciones sociales que te nutren emocionalmente?",
+    "alternativas": [ "Sí, varias", "Unas pocas", "Muy pocas", "Ninguna" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 30,
+    "texto": "¿Sientes gratitud por tu vida actualmente?",
+    "alternativas": [ "Sí, a diario", "Con frecuencia", "Ocasionalmente", "Casi nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 31,
+    "texto": "¿Cuándo te equivocas, cómo reaccionas?",
+    "alternativas": [ "Aprendo del error", "Me molesto pero sigo", "Me castigo mentalmente", "Me hundo en la culpa" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 32,
+    "texto": "¿Te comparas constantemente con otras personas?",
+    "alternativas": [ "Nunca", "Rara vez", "A menudo", "Todo el tiempo" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 33,
+    "texto": "¿Sientes que estás donde quieres estar en tu vida?",
+    "alternativas": [ "Sí, plenamente", "En camino", "Lejos aún", "Nada que ver con lo que deseo" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 34,
+    "texto": "¿Tienes tiempo para ti mismo durante la semana?",
+    "alternativas": [ "Sí, todos los días", "Algunos días", "Rara vez", "Nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 35,
+    "texto": "¿Cuánto control crees tener sobre tus emociones?",
+    "alternativas": [ "Mucho", "Moderado", "Poco", "Ninguno" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 36,
+    "texto": "¿Cómo manejas los cambios inesperados en tu vida?",
+    "alternativas": [ "Con apertura y adaptación", "Con algo de ansiedad", "Con estrés", "Con bloqueo total" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 37,
+    "texto": "¿Cómo definirías tu autoestima?",
+    "alternativas": [ "Alta y estable", "Aceptable", "Baja", "Muy baja" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 38,
+    "texto": "¿Te sientes orgulloso de ti mismo?",
+    "alternativas": [ "Sí, mucho", "A veces", "Rara vez", "Nunca" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 39,
+    "texto": "¿Estás satisfecho con tu entorno actual (hogar, trabajo, comunidad)?",
+    "alternativas": [ "Muy satisfecho", "En parte", "Poco satisfecho", "Nada satisfecho" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  },
+  {
+    "id": 40,
+    "texto": "¿Te sientes motivado a seguir creciendo como persona?",
+    "alternativas": [ "Sí, constantemente", "A veces", "Me cuesta mucho", "No siento motivación" ],
+    "puntos": [ 3, 2, 1, 0 ]
+  }
+]
